@@ -4,14 +4,14 @@
    <stop stop-color="#060606"/>
    <stop offset="1" stop-opacity="0"/>
   </linearGradient>
-  <linearGradient id="b" y1="392.36" y2="336.36" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="translate(-48-332.36)">
+  <linearGradient id="b" y1="392.36" y2="336.36" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="translate(-48 -332.36)">
    <stop stop-color="#ffffff" stop-opacity="0"/>
    <stop offset="1" stop-color="#ffffff" stop-opacity=".2"/>
   </linearGradient>
   <path id="c" d="m10 61v-58h30l14 14v44h-14z"/>
  </defs>
  <use fill="#eeeeee" xlink:href="#c"/>
- <g transform="scale(1-1)">
+ <g transform="scale(1 -1)">
   <rect width="30" x="10" opacity=".6" y="-4" fill="#ffffff" height="1"/>
   <rect width="44" x="10" opacity=".15" y="-61" height="1"/>
  </g>

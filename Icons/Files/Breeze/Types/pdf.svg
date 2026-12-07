@@ -1,6 +1,6 @@
 <svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <defs>
-        <linearGradient id="a" x2="0" y1="392.36" y2="336.36" gradientTransform="translate(-14-332.36)" gradientUnits="userSpaceOnUse">
+        <linearGradient id="a" x2="0" y1="392.36" y2="336.36" gradientTransform="translate(-14 -332.36)" gradientUnits="userSpaceOnUse">
             <stop stop-color="#fff" stop-opacity="0" offset="0"/>
             <stop stop-color="#fff" stop-opacity=".15" offset="1"/>
         </linearGradient>

@@ -57,7 +57,7 @@
        y2="3"
        x2="0"
        gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(1 0 0-1 0 64)">
+       gradientTransform="matrix(1 0 0 -1 0 64)">
       <stop
          stop-color="#22a7f0"
          id="stop7" />
@@ -72,7 +72,7 @@
        y2="47"
        x2="0"
        gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(1 0 0-1 0 64)">
+       gradientTransform="matrix(1 0 0 -1 0 64)">
       <stop
          stop-color="#c8e3fe"
          id="stop12" />

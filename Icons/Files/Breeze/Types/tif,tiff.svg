@@ -4,7 +4,7 @@
    <stop stop-color="#060606"/>
    <stop offset="1" stop-opacity="0"/>
   </linearGradient>
-  <linearGradient id="b" y1="392.36" y2="320.48" x2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 .84587-34-272.73)">
+  <linearGradient id="b" y1="392.36" y2="320.48" x2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 .84587 -34 -272.73)">
    <stop stop-color="#ffffff" stop-opacity="0"/>
    <stop offset="1" stop-color="#ffffff" stop-opacity=".2"/>
   </linearGradient>

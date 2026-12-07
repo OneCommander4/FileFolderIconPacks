@@ -10,9 +10,9 @@
         </linearGradient>
         <path id="c" d="m442 1215.36v-58h30l14 14v44h-14z"/>
     </defs>
-    <g transform="translate(-432-1154.36)">
+    <g transform="translate(-432 -1154.36)">
         <use fill="#cf74e0" xlink:href="#c"/>
-        <g transform="scale(1-1)" color="#000000" color-rendering="auto" image-rendering="auto" shape-rendering="auto" text-rendering="auto">
+        <g transform="scale(1 -1)" color="#000000" color-rendering="auto" image-rendering="auto" shape-rendering="auto" text-rendering="auto">
             <rect x="442" y="-1158.36" width="30" height="1" fill="#fff" opacity=".5"/>
             <rect x="442" y="-1215.36" width="44" height="1" opacity=".25"/>
         </g>

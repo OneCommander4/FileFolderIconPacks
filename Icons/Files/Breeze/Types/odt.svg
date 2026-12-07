@@ -4,15 +4,15 @@
    <stop stop-color="#060606"/>
    <stop offset="1" stop-opacity="0"/>
   </linearGradient>
-  <linearGradient id="b" y1="392.36" y2="336.36" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="translate(-2-36)">
+  <linearGradient id="b" y1="392.36" y2="336.36" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="translate(-2 -36)">
    <stop stop-color="#ffffff" stop-opacity="0"/>
    <stop offset="1" stop-color="#ffffff" stop-opacity=".2"/>
   </linearGradient>
   <path id="c" d="m56 357.36v-58h30l14 14v44h-14z"/>
  </defs>
- <g transform="translate(-46-296.36)">
+ <g transform="translate(-46 -296.36)">
   <use fill="#1bb2fb" xlink:href="#c"/>
-  <g color-rendering="auto" color-interpolation-filters="linearRGB" shape-rendering="auto" image-rendering="auto" text-rendering="auto" color-interpolation="sRGB" color="#000000" transform="scale(1-1)">
+  <g color-rendering="auto" color-interpolation-filters="linearRGB" shape-rendering="auto" image-rendering="auto" text-rendering="auto" color-interpolation="sRGB" color="#000000" transform="scale(1 -1)">
    <rect opacity=".5" x="56" y="-300.36" width="30" fill="#ffffff" height="1"/>
    <rect opacity=".25" x="56" y="-357.36" width="44" height="1"/>
   </g>

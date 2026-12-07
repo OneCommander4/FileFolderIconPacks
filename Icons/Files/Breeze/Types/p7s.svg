@@ -12,11 +12,11 @@
         <inkscape:grid id="grid4173" type="xygrid" />
     </sodipodi:namedview>
     <defs id="defs4">
-        <linearGradient gradientTransform="matrix(1 0 0-1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="61" y1="3" id="a">
+        <linearGradient gradientTransform="matrix(1 0 0 -1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="61" y1="3" id="a">
             <stop id="stop7" stop-color="#5e6b78" />
             <stop id="stop9" stop-color="#768492" offset="1" />
         </linearGradient>
-        <linearGradient gradientTransform="matrix(1 0 0-1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="47" y1="61" id="b">
+        <linearGradient gradientTransform="matrix(1 0 0 -1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="47" y1="61" id="b">
             <stop id="stop12" stop-color="#dedede" />
             <stop id="stop14" stop-color="#fbfbfb" offset="1" />
         </linearGradient>

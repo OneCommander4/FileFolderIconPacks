@@ -11,7 +11,7 @@
   <path id="c" d="m10 61v-58h30l14 14v44h-14z"/>
  </defs>
  <use fill="#21a8f1" xlink:href="#c"/>
- <g transform="scale(1-1)">
+ <g transform="scale(1 -1)">
   <rect width="30" x="10" opacity=".5" y="-4" fill="#ffffff" height="1"/>
   <rect width="44" x="10" opacity=".25" y="-61" height="1" fill-opacity=".294"/>
  </g>

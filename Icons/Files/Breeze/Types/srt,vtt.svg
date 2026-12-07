@@ -2,11 +2,11 @@
 <svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" inkscape:version="1.1-dev (d80adc983d, 2020-06-15)" sodipodi:docname="application-x-srt.svg" id="svg35" version="1.1" height="64" viewBox="0 0 64 64" width="64">
     <sodipodi:namedview inkscape:current-layer="svg35" showgrid="false" id="namedview37" inkscape:window-height="480" inkscape:window-width="640" inkscape:pageshadow="2" inkscape:pageopacity="0" guidetolerance="10" gridtolerance="10" objecttolerance="10" borderopacity="1" bordercolor="#666666" pagecolor="#ffffff" />
     <defs id="defs17">
-        <linearGradient gradientTransform="matrix(1 0 0-1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="61" y1="3" id="a">
+        <linearGradient gradientTransform="matrix(1 0 0 -1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="61" y1="3" id="a">
             <stop id="stop2" stop-color="#5e6b78" />
             <stop id="stop4" stop-color="#768492" offset="1" />
         </linearGradient>
-        <linearGradient gradientTransform="matrix(1 0 0-1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="47" y1="61" id="b">
+        <linearGradient gradientTransform="matrix(1 0 0 -1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y2="47" y1="61" id="b">
             <stop offset="0" stop-color="#fbfbfb" id="stop9" />
             <stop offset="1" stop-color="#dedede" id="stop7" />
         </linearGradient>
@@ -16,7 +16,7 @@
         </linearGradient>
     </defs>
     <path id="path19" d="m10 61v-58h30l14 14v44h-14z" fill="url(#a)" />
-    <g id="g25" transform="scale(1-1)">
+    <g id="g25" transform="scale(1 -1)">
         <rect id="rect21" fill-opacity=".412" height="1" fill="#ffffff" y="-4" x="10" width="30" />
         <rect id="rect23" fill-opacity=".294" height="1" fill="#2e3132" y="-61" x="10" width="44" />
     </g>
